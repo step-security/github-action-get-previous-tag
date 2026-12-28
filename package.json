@@ -14,7 +14,7 @@
     "axios": "^1.20.0"
   },
   "devDependencies": {
-    "@vercel/ncc": "^0.44.0"
+    "@vercel/ncc": "^0.45.1"
   },
   "homepage": "https://github.com/step-security/github-action-get-previous-tag#readme",
   "repository": {
